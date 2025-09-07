@@ -4,7 +4,7 @@ const price = document.getElementById("price");
 const total = document.getElementById("total");
 
 // state or data
-const productPrice = 15000;
+const productPrice = 18000;
 let totalPrice = 0;
 
 // set product price initially
