@@ -5,7 +5,7 @@
 <br />
  <p align="center">
     <img src="https://avatars.githubusercontent.com/u/73503432?v=4" alt="Logo" width="80" height="80" />
-    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/your-first-component" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 4</a></h3>
+    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/importing-and-exporting-components" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 5</a></h3>
 </p>
 
 <!-- TABLE OF CONTENTS -->
@@ -22,7 +22,7 @@
 
 ## ![htmlIcon][htmlicon-shield] Get Project
 
-In this video, we learned about React components, how they are utilized in creating React applications, and the rules to adhere to. We also demonstrated examples of a Gallery and Profile component. If you wish to give it a try, you can clone our repository and experiment with it on your own.
+Explore the ins and outs of importing and exporting React components in this tutorial. Gain a solid understanding of how to integrate external components into your React projects and effectively share them across different parts of your application. Follow the attached guide to download the codebase featured in the video, allowing you to implement these techniques in your own projects effortlessly.
 
 <!-- HOW TO RUN -->
 
@@ -40,15 +40,11 @@ Please follow the below instructions to run this branch in your machine:
    ```sh
    cd rnext
    ```
-4. Checkout/switch to branch 1.4
+4. Checkout/switch to branch 1.5
    ```sh
-   git checkout 1.4
+   git checkout 1.5
    ```
-5. Just run this command to install node dependencies
-   ```sh
-   npm i
-   ```
-6. Just run this command
+5. Just run this command
    ```sh
    npm run dev
    ```
