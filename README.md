@@ -5,7 +5,7 @@
 <br />
  <p align="center">
     <img src="https://avatars.githubusercontent.com/u/73503432?v=4" alt="Logo" width="80" height="80" />
-    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/react-installation-and-editor-setup-with-tailwind-css" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 2</a></h3>
+    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/understanding-react-virtual-dom-concept" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 3</a></h3>
 </p>
 
 <!-- TABLE OF CONTENTS -->
@@ -22,7 +22,7 @@
 
 ## ![htmlIcon][htmlicon-shield] Get Project
 
-In this video, you learned how to install Node.js, NPM, VSCode, and the necessary extensions. Now, perform these steps on your own to prepare for the next video.
+This tutorial goes into the heart of React's efficiency with the Virtual DOM. Learn how React uses a virtual version of the DOM to optimize rendering. Understand the concept of a Virtual DOM and how it improves React application speed by reducing actual DOM manipulations. The benefits and implementation of React's Virtual DOM will be demonstrated via practical examples.
 
 <!-- HOW TO RUN -->
 
@@ -40,63 +40,13 @@ Please follow the below instructions to run this branch in your machine:
    ```sh
    cd rnext
    ```
-4. Checkout/switch to branch 1.2
+4. Checkout/switch to branch 1.3
    ```sh
-   git checkout 1.2
+   git checkout 1.3
    ```
-5. Just run this command to install node dependencies
-   ```sh
-   npm i
-   ```
-6. Just run this command
-   ```sh
-   npm run dev
-   ```
+
 
 <br>
-
-## ![vscodeIcon][vscode-shield] VS Code Settings
-
-You can copy these settings and adjust them according to your current configurations.
-
-```json
-{
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "editor.formatOnSave": true,
-  "editor.codeActionsOnSave": {
-    "source.fixAll.eslint": "explicit",
-    "source.fixAll.tslint": "explicit",
-    "source.organizeImports": "explicit"
-  },
-  "eslint.run": "onSave",
-  "emmet.includeLanguages": {
-    "javascript": "javascriptreact"
-  },
-  "path-autocomplete.extensionOnImport": true,
-  "path-autocomplete.excludedItems": {
-    "*/.js": {
-      "when": "**"
-    },
-    "*/.jsx": {
-      "when": "**"
-    }
-  },
-  "javascript.validate.enable": false,
-  "typescript.validate.enable": false
-}
-```
-
-Here is the code for the VS Code snippets as well.
-
-```json
-{
-  "React component": {
-    "prefix": "rfc",
-    "body": ["export default function $1(){", "    return (", "        $2", "    );", "}"],
-    "description": "React functional component"
-  }
-}
-```
 
 <br/>
 <!-- CONTACT  -->
@@ -126,4 +76,3 @@ Here is the code for the VS Code snippets as well.
 [htmlicon-shield]: https://img.icons8.com/external-flaticons-flat-flat-icons/28/undefined/external-html-computer-programming-flaticons-flat-flat-icons.png
 [rocketicon-shield]: https://img.icons8.com/?size=24&id=bY5t0noHcfXn&format=png
 [contacticon-shield]: https://img.icons8.com/external-flaticons-lineal-color-flat-icons/28/undefined/external-support-communication-media-flaticons-lineal-color-flat-icons.png
-[vscode-shield]: https://img.icons8.com/?size=24&id=9OGIyU8hrxW5&format=png
