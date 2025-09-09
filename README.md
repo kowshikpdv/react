@@ -5,7 +5,7 @@
 <br />
  <p align="center">
     <img src="https://avatars.githubusercontent.com/u/73503432?v=4" alt="Logo" width="80" height="80" />
-    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/importing-and-exporting-components" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 5</a></h3>
+    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/writing-markup-with-jsx" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 6</a></h3>
 </p>
 
 <!-- TABLE OF CONTENTS -->
@@ -22,7 +22,7 @@
 
 ## ![htmlIcon][htmlicon-shield] Get Project
 
-Explore the ins and outs of importing and exporting React components in this tutorial. Gain a solid understanding of how to integrate external components into your React projects and effectively share them across different parts of your application. Follow the attached guide to download the codebase featured in the video, allowing you to implement these techniques in your own projects effortlessly.
+Begin your journey of producing markup with JSX by learning the fundamentals of this powerful syntax. Discover the differences between JSX and HTML, and how JSX delivers a dynamic and expressive approach to creating user interfaces. The following tutorial walks you through the process of displaying information with JSX, including practical tips and examples along the way.
 
 <!-- HOW TO RUN -->
 
@@ -40,14 +40,20 @@ Please follow the below instructions to run this branch in your machine:
    ```sh
    cd rnext
    ```
-4. Checkout/switch to branch 1.5
+4. Checkout/switch to branch 1.6
    ```sh
-   git checkout 1.5
+   git checkout 1.6
    ```
-5. Just run this command
+5. Just run this command to install node dependencies
+   ```sh
+   npm i
+   ```
+6. Just run this command
    ```sh
    npm run dev
    ```
+
+<br>
 
 <br/>
 <!-- CONTACT  -->
