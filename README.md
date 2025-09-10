@@ -5,7 +5,7 @@
 <br />
  <p align="center">
     <img src="https://avatars.githubusercontent.com/u/73503432?v=4" alt="Logo" width="80" height="80" />
-    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/writing-markup-with-jsx" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 6</a></h3>
+    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/javascript-in-jsx-with-curly-braces" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 7</a></h3>
 </p>
 
 <!-- TABLE OF CONTENTS -->
@@ -22,7 +22,7 @@
 
 ## ![htmlIcon][htmlicon-shield] Get Project
 
-Begin your journey of producing markup with JSX by learning the fundamentals of this powerful syntax. Discover the differences between JSX and HTML, and how JSX delivers a dynamic and expressive approach to creating user interfaces. The following tutorial walks you through the process of displaying information with JSX, including practical tips and examples along the way.
+Explore the use of curly braces in React by digging into the integration of JavaScript within JSX. Learn how to use JavaScript expressions directly into your JSX code to create dynamic and data-driven React components. This video shows you how to effortlessly integrate JavaScript functionality into your JSX, enabling a new level of freedom in your React apps.
 
 <!-- HOW TO RUN -->
 
@@ -40,9 +40,9 @@ Please follow the below instructions to run this branch in your machine:
    ```sh
    cd rnext
    ```
-4. Checkout/switch to branch 1.6
+4. Checkout/switch to branch 1.7
    ```sh
-   git checkout 1.6
+   git checkout 1.7
    ```
 5. Just run this command to install node dependencies
    ```sh
