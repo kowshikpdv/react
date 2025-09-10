@@ -5,7 +5,7 @@
 <br />
  <p align="center">
     <img src="https://avatars.githubusercontent.com/u/73503432?v=4" alt="Logo" width="80" height="80" />
-    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/javascript-in-jsx-with-curly-braces" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 7</a></h3>
+    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/passing-props-to-a-component" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 8</a></h3>
 </p>
 
 <!-- TABLE OF CONTENTS -->
@@ -22,7 +22,7 @@
 
 ## ![htmlIcon][htmlicon-shield] Get Project
 
-Explore the use of curly braces in React by digging into the integration of JavaScript within JSX. Learn how to use JavaScript expressions directly into your JSX code to create dynamic and data-driven React components. This video shows you how to effortlessly integrate JavaScript functionality into your JSX, enabling a new level of freedom in your React apps.
+Our in-depth lesson will teach you how to send props in React components. Investigate the process for transmitting data from one component to another via props—essential for developing dynamic and reusable React apps. This lesson will lead you through practical examples of how to pass information and change component behavior.
 
 <!-- HOW TO RUN -->
 
@@ -40,9 +40,9 @@ Please follow the below instructions to run this branch in your machine:
    ```sh
    cd rnext
    ```
-4. Checkout/switch to branch 1.7
+4. Checkout/switch to branch 1.8
    ```sh
-   git checkout 1.7
+   git checkout 1.8
    ```
 5. Just run this command to install node dependencies
    ```sh
