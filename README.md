@@ -5,7 +5,7 @@
 <br />
  <p align="center">
     <img src="https://avatars.githubusercontent.com/u/73503432?v=4" alt="Logo" width="80" height="80" />
-    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/passing-props-to-a-component" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 8</a></h3>
+    <h3 align="center "><a href="https://learnwithsumit.com/rnext/courses/rnext/conditional-rendering" target="_blank" >REACTIVE ACCELERATOR - MODULE 1 - LESSON 9</a></h3>
 </p>
 
 <!-- TABLE OF CONTENTS -->
@@ -22,7 +22,7 @@
 
 ## ![htmlIcon][htmlicon-shield] Get Project
 
-Our in-depth lesson will teach you how to send props in React components. Investigate the process for transmitting data from one component to another via props—essential for developing dynamic and reusable React apps. This lesson will lead you through practical examples of how to pass information and change component behavior.
+Learn the magic of React Conditional Rendering with our comprehensive guide. Learn how to construct responsive and adaptive user interfaces by dynamically rendering components based on situations. This lesson walks you through real-world examples of how to utilize conditional statements to control the display and content of React components.
 
 <!-- HOW TO RUN -->
 
@@ -40,9 +40,9 @@ Please follow the below instructions to run this branch in your machine:
    ```sh
    cd rnext
    ```
-4. Checkout/switch to branch 1.8
+4. Checkout/switch to branch 1.9
    ```sh
-   git checkout 1.8
+   git checkout 1.9
    ```
 5. Just run this command to install node dependencies
    ```sh
